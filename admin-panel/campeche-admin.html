@@ -1,0 +1,756 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campeche Mágico - Panel de Administración</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary-color: #F4A460;
+            --secondary-color: #4A90E2;
+            --success-color: #27ae60;
+            --danger-color: #e74c3c;
+            --warning-color: #f39c12;
+        }
+
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding-bottom: 100px;
+        }
+
+        .header-admin {
+            background: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 30px;
+        }
+
+        .header-admin h1 {
+            color: var(--primary-color);
+            font-weight: bold;
+            margin: 0;
+        }
+
+        .header-admin .subtitle {
+            color: #666;
+            font-size: 14px;
+        }
+
+        .connection-status {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            z-index: 1000;
+        }
+
+        .connection-badge {
+            padding: 8px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+        }
+
+        .search-filter-section {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+
+        .alerta-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .alerta-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+        }
+
+        .alerta-card.inactive {
+            opacity: 0.6;
+        }
+
+        .alerta-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: start;
+            margin-bottom: 15px;
+        }
+
+        .alerta-title {
+            font-size: 18px;
+            font-weight: bold;
+            color: #333;
+            margin-bottom: 5px;
+        }
+
+        .alerta-title-en {
+            font-size: 14px;
+            color: #666;
+            font-style: italic;
+        }
+
+        .tipo-badge {
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .tipo-CLIMA { background: #3498db; color: white; }
+        .tipo-MAREA { background: #1abc9c; color: white; }
+        .tipo-SEGURIDAD { background: #e74c3c; color: white; }
+        .tipo-EVENTO { background: #9b59b6; color: white; }
+        .tipo-TRANSPORTE { background: #f39c12; color: white; }
+        .tipo-SALUD { background: #27ae60; color: white; }
+
+        .alerta-mensaje {
+            color: #555;
+            margin: 10px 0;
+            line-height: 1.6;
+        }
+
+        .alerta-footer {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #eee;
+        }
+
+        .btn-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            background: var(--primary-color);
+            color: white;
+            border: none;
+            font-size: 24px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+            cursor: pointer;
+            z-index: 999;
+            transition: transform 0.3s;
+        }
+
+        .btn-float:hover {
+            transform: scale(1.1);
+            background: #e89450;
+        }
+
+        .modal-header {
+            background: var(--primary-color);
+            color: white;
+        }
+
+        .form-label {
+            font-weight: 600;
+            color: #333;
+        }
+
+        .no-results {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .no-results i {
+            font-size: 60px;
+            margin-bottom: 20px;
+            opacity: 0.5;
+        }
+
+        .loading-spinner {
+            text-align: center;
+            padding: 60px 20px;
+            color: white;
+        }
+
+        .loading-spinner .spinner-border {
+            width: 3rem;
+            height: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .alerta-footer {
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .btn-float {
+                bottom: 20px;
+                right: 20px;
+                width: 50px;
+                height: 50px;
+                font-size: 20px;
+            }
+        }
+
+        .toast-container {
+            position: fixed;
+            top: 80px;
+            right: 20px;
+            z-index: 1050;
+        }
+    </style>
+</head>
+<body>
+    <!-- Connection Status Badge -->
+    <div class="connection-status">
+        <span class="connection-badge bg-secondary" id="connectionStatus">
+            <i class="fas fa-circle-notch fa-spin"></i> Conectando...
+        </span>
+    </div>
+
+    <!-- Header -->
+    <div class="header-admin">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-8">
+                    <h1><i class="fas fa-landmark"></i> Campeche Mágico</h1>
+                    <p class="subtitle mb-0">Panel de Administración de Alertas</p>
+                </div>
+                <div class="col-md-4 text-end">
+                    <small class="text-muted">Última actualización: <span id="lastUpdate">--:--</span></small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Search and Filter Section -->
+    <div class="container">
+        <div class="search-filter-section">
+            <div class="row align-items-center">
+                <div class="col-md-6 mb-3 mb-md-0">
+                    <div class="input-group">
+                        <span class="input-group-text"><i class="fas fa-search"></i></span>
+                        <input type="text" class="form-control" id="searchInput" placeholder="Buscar por título...">
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="btn-group w-100" role="group">
+                        <button type="button" class="btn btn-outline-primary active" data-filter="todas">
+                            <i class="fas fa-list"></i> Todas
+                        </button>
+                        <button type="button" class="btn btn-outline-success" data-filter="activas">
+                            <i class="fas fa-check-circle"></i> Activas
+                        </button>
+                        <button type="button" class="btn btn-outline-danger" data-filter="urgentes">
+                            <i class="fas fa-exclamation-triangle"></i> Urgentes
+                        </button>
+                        <select class="form-select" id="tipoFilter" style="max-width: 200px;">
+                            <option value="">Todos los tipos</option>
+                            <option value="CLIMA">CLIMA</option>
+                            <option value="MAREA">MAREA</option>
+                            <option value="SEGURIDAD">SEGURIDAD</option>
+                            <option value="EVENTO">EVENTO</option>
+                            <option value="TRANSPORTE">TRANSPORTE</option>
+                            <option value="SALUD">SALUD</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Alertas Container -->
+    <div class="container">
+        <div id="alertasContainer">
+            <div class="loading-spinner">
+                <div class="spinner-border text-light" role="status">
+                    <span class="visually-hidden">Cargando...</span>
+                </div>
+                <p class="mt-3">Cargando alertas...</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Floating Add Button -->
+    <button class="btn-float" id="btnAddAlerta" title="Agregar Nueva Alerta">
+        <i class="fas fa-plus"></i>
+    </button>
+
+    <!-- Modal para Agregar/Editar Alerta -->
+    <div class="modal fade" id="alertaModal" tabindex="-1">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="modalTitle">
+                        <i class="fas fa-plus-circle"></i> Agregar Nueva Alerta
+                    </h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <form id="alertaForm">
+                        <input type="hidden" id="alertaId">
+                        <input type="hidden" id="alertaKey">
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label for="tipoSelect" class="form-label">Tipo de Alerta *</label>
+                                <select class="form-select" id="tipoSelect" required>
+                                    <option value="">Selecciona un tipo</option>
+                                    <option value="CLIMA">☁️ CLIMA</option>
+                                    <option value="MAREA">🌊 MAREA</option>
+                                    <option value="SEGURIDAD">⚠️ SEGURIDAD</option>
+                                    <option value="EVENTO">📅 EVENTO</option>
+                                    <option value="TRANSPORTE">🚗 TRANSPORTE</option>
+                                    <option value="SALUD">🏥 SALUD</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label for="fechaInput" class="form-label">Fecha *</label>
+                                <input type="text" class="form-control" id="fechaInput" placeholder="Ej: Hoy, Mañana, Fin de semana" required maxlength="50">
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="tituloInput" class="form-label">Título (Español) *</label>
+                            <input type="text" class="form-control" id="tituloInput" placeholder="Título en español" required maxlength="100">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="tituloEnInput" class="form-label">Title (English) *</label>
+                            <input type="text" class="form-control" id="tituloEnInput" placeholder="Title in English" required maxlength="100">
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensajeInput" class="form-label">Mensaje (Español) *</label>
+                            <textarea class="form-control" id="mensajeInput" rows="3" placeholder="Mensaje completo en español" required maxlength="500"></textarea>
+                            <small class="text-muted"><span id="mensajeCount">0</span>/500 caracteres</small>
+                        </div>
+
+                        <div class="mb-3">
+                            <label for="mensajeEnInput" class="form-label">Message (English) *</label>
+                            <textarea class="form-control" id="mensajeEnInput" rows="3" placeholder="Full message in English" required maxlength="500"></textarea>
+                            <small class="text-muted"><span id="mensajeEnCount">0</span>/500 caracteres</small>
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6">
+                                <div class="form-check form-switch mb-3">
+                                    <input class="form-check-input" type="checkbox" id="activaCheck" checked>
+                                    <label class="form-check-label" for="activaCheck">
+                                        <strong>Activa</strong> (mostrar en la app)
+                                    </label>
+                                </div>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-check form-switch mb-3">
+                                    <input class="form-check-input" type="checkbox" id="urgenteCheck">
+                                    <label class="form-check-label" for="urgenteCheck">
+                                        <strong>Urgente</strong> (alerta prioritaria)
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+                        <i class="fas fa-times"></i> Cancelar
+                    </button>
+                    <button type="button" class="btn btn-primary" id="btnGuardarAlerta">
+                        <i class="fas fa-save"></i> Guardar Alerta
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Firebase SDK (Compat version) -->
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/10.7.1/firebase-database-compat.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // ========== FIREBASE CONFIGURATION ==========
+        const firebaseConfig = {
+            databaseURL: "https://YOUR-PROJECT-ID-default-rtdb.firebaseio.com"
+        };
+
+        firebase.initializeApp(firebaseConfig);
+        const database = firebase.database();
+        const alertasRef = database.ref('alertas');
+
+        // ========== GLOBAL VARIABLES ==========
+        let todasLasAlertas = [];
+        let filtroActual = 'todas';
+        let busquedaActual = '';
+        let tipoFiltroActual = '';
+        let modalAlerta = null;
+        let modoEdicion = false;
+
+        // ========== ICONS MAP ==========
+        const iconosPorTipo = {
+            'CLIMA': 'fa-cloud-rain',
+            'MAREA': 'fa-water',
+            'SEGURIDAD': 'fa-triangle-exclamation',
+            'EVENTO': 'fa-calendar-days',
+            'TRANSPORTE': 'fa-car',
+            'SALUD': 'fa-hospital'
+        };
+
+        // ========== INITIALIZE ==========
+        document.addEventListener('DOMContentLoaded', function() {
+            modalAlerta = new bootstrap.Modal(document.getElementById('alertaModal'));
+            inicializarEventListeners();
+            escucharAlertas();
+        });
+
+        // ========== EVENT LISTENERS ==========
+        function inicializarEventListeners() {
+            // Botón agregar
+            document.getElementById('btnAddAlerta').addEventListener('click', abrirModalNueva);
+
+            // Botón guardar
+            document.getElementById('btnGuardarAlerta').addEventListener('click', guardarAlerta);
+
+            // Búsqueda
+            document.getElementById('searchInput').addEventListener('input', function(e) {
+                busquedaActual = e.target.value.toLowerCase();
+                renderizarAlertas();
+            });
+
+            // Filtros de botones
+            document.querySelectorAll('[data-filter]').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    document.querySelectorAll('[data-filter]').forEach(b => b.classList.remove('active'));
+                    this.classList.add('active');
+                    filtroActual = this.dataset.filter;
+                    renderizarAlertas();
+                });
+            });
+
+            // Filtro por tipo
+            document.getElementById('tipoFilter').addEventListener('change', function(e) {
+                tipoFiltroActual = e.target.value;
+                renderizarAlertas();
+            });
+
+            // Contadores de caracteres
+            document.getElementById('mensajeInput').addEventListener('input', function(e) {
+                document.getElementById('mensajeCount').textContent = e.target.value.length;
+            });
+
+            document.getElementById('mensajeEnInput').addEventListener('input', function(e) {
+                document.getElementById('mensajeEnCount').textContent = e.target.value.length;
+            });
+
+            // Limpiar form al cerrar modal
+            document.getElementById('alertaModal').addEventListener('hidden.bs.modal', limpiarFormulario);
+        }
+
+        // ========== FIREBASE LISTENERS ==========
+        function escucharAlertas() {
+            alertasRef.on('value', (snapshot) => {
+                actualizarEstadoConexion(true);
+                todasLasAlertas = [];
+
+                if (snapshot.exists()) {
+                    snapshot.forEach((childSnapshot) => {
+                        const alerta = childSnapshot.val();
+                        alerta.key = childSnapshot.key;
+                        todasLasAlertas.push(alerta);
+                    });
+
+                    // Ordenar por ID descendente
+                    todasLasAlertas.sort((a, b) => b.id - a.id);
+                }
+
+                actualizarUltimaActualizacion();
+                renderizarAlertas();
+            }, (error) => {
+                actualizarEstadoConexion(false);
+                mostrarToast('Error al conectar con Firebase', 'danger');
+                console.error('Error:', error);
+            });
+        }
+
+        // ========== RENDER FUNCTIONS ==========
+        function renderizarAlertas() {
+            const container = document.getElementById('alertasContainer');
+            let alertasFiltradas = filtrarAlertas();
+
+            if (alertasFiltradas.length === 0) {
+                container.innerHTML = `
+                    <div class="no-results">
+                        <i class="fas fa-inbox"></i>
+                        <h4>No se encontraron alertas</h4>
+                        <p>Prueba con otros filtros o agrega una nueva alerta</p>
+                    </div>
+                `;
+                return;
+            }
+
+            const html = alertasFiltradas.map(alerta => crearCardAlerta(alerta)).join('');
+            container.innerHTML = `<div class="row">${html}</div>`;
+        }
+
+        function filtrarAlertas() {
+            return todasLasAlertas.filter(alerta => {
+                // Filtro por búsqueda
+                if (busquedaActual) {
+                    const tituloMatch = alerta.titulo.toLowerCase().includes(busquedaActual);
+                    const tituloEnMatch = alerta.tituloEn.toLowerCase().includes(busquedaActual);
+                    if (!tituloMatch && !tituloEnMatch) return false;
+                }
+
+                // Filtro por tipo
+                if (tipoFiltroActual && alerta.tipo !== tipoFiltroActual) return false;
+
+                // Filtros de estado
+                if (filtroActual === 'activas' && !alerta.activa) return false;
+                if (filtroActual === 'urgentes' && !alerta.esUrgente) return false;
+
+                return true;
+            });
+        }
+
+        function crearCardAlerta(alerta) {
+            const icono = iconosPorTipo[alerta.tipo] || 'fa-info-circle';
+            const inactiveClass = !alerta.activa ? 'inactive' : '';
+            
+            return `
+                <div class="col-md-6">
+                    <div class="alerta-card ${inactiveClass}">
+                        <div class="alerta-header">
+                            <div>
+                                <span class="tipo-badge tipo-${alerta.tipo}">
+                                    <i class="fas ${icono}"></i> ${alerta.tipo}
+                                </span>
+                                ${alerta.esUrgente ? '<span class="badge bg-danger ms-2">URGENTE</span>' : ''}
+                                ${alerta.activa ? '<span class="badge bg-success ms-2">ACTIVA</span>' : '<span class="badge bg-secondary ms-2">INACTIVA</span>'}
+                            </div>
+                            <small class="text-muted">#${alerta.id}</small>
+                        </div>
+
+                        <div class="alerta-title">${alerta.titulo}</div>
+                        <div class="alerta-title-en">${alerta.tituloEn}</div>
+
+                        <div class="alerta-mensaje">
+                            <strong>ES:</strong> ${alerta.mensaje}<br>
+                            <strong>EN:</strong> ${alerta.mensajeEn}
+                        </div>
+
+                        <div class="alerta-footer">
+                            <div>
+                                <i class="fas fa-calendar"></i> ${alerta.fecha}
+                            </div>
+                            <div class="btn-group">
+                                <button class="btn btn-sm btn-outline-primary" onclick="editarAlerta('${alerta.key}')">
+                                    <i class="fas fa-edit"></i> Editar
+                                </button>
+                                <button class="btn btn-sm btn-outline-${alerta.activa ? 'warning' : 'success'}" onclick="toggleActiva('${alerta.key}', ${alerta.activa})">
+                                    <i class="fas fa-power-off"></i> ${alerta.activa ? 'Desactivar' : 'Activar'}
+                                </button>
+                                <button class="btn btn-sm btn-outline-danger" onclick="eliminarAlerta('${alerta.key}', '${alerta.titulo}')">
+                                    <i class="fas fa-trash"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        // ========== MODAL FUNCTIONS ==========
+        function abrirModalNueva() {
+            modoEdicion = false;
+            limpiarFormulario();
+            document.getElementById('modalTitle').innerHTML = '<i class="fas fa-plus-circle"></i> Agregar Nueva Alerta';
+            modalAlerta.show();
+        }
+
+        function editarAlerta(key) {
+            const alerta = todasLasAlertas.find(a => a.key === key);
+            if (!alerta) return;
+
+            modoEdicion = true;
+            document.getElementById('modalTitle').innerHTML = '<i class="fas fa-edit"></i> Editar Alerta';
+            
+            document.getElementById('alertaId').value = alerta.id;
+            document.getElementById('alertaKey').value = alerta.key;
+            document.getElementById('tipoSelect').value = alerta.tipo;
+            document.getElementById('tituloInput').value = alerta.titulo;
+            document.getElementById('tituloEnInput').value = alerta.tituloEn;
+            document.getElementById('mensajeInput').value = alerta.mensaje;
+            document.getElementById('mensajeEnInput').value = alerta.mensajeEn;
+            document.getElementById('fechaInput').value = alerta.fecha;
+            document.getElementById('activaCheck').checked = alerta.activa;
+            document.getElementById('urgenteCheck').checked = alerta.esUrgente;
+
+            document.getElementById('mensajeCount').textContent = alerta.mensaje.length;
+            document.getElementById('mensajeEnCount').textContent = alerta.mensajeEn.length;
+
+            modalAlerta.show();
+        }
+
+        function limpiarFormulario() {
+            document.getElementById('alertaForm').reset();
+            document.getElementById('alertaId').value = '';
+            document.getElementById('alertaKey').value = '';
+            document.getElementById('activaCheck').checked = true;
+            document.getElementById('urgenteCheck').checked = false;
+            document.getElementById('mensajeCount').textContent = '0';
+            document.getElementById('mensajeEnCount').textContent = '0';
+        }
+
+        // ========== CRUD FUNCTIONS ==========
+        function guardarAlerta() {
+            const form = document.getElementById('alertaForm');
+            if (!form.checkValidity()) {
+                form.reportValidity();
+                return;
+            }
+
+            const btnGuardar = document.getElementById('btnGuardarAlerta');
+            btnGuardar.disabled = true;
+            btnGuardar.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Guardando...';
+
+            const alerta = {
+                tipo: document.getElementById('tipoSelect').value,
+                titulo: document.getElementById('tituloInput').value.trim(),
+                tituloEn: document.getElementById('tituloEnInput').value.trim(),
+                mensaje: document.getElementById('mensajeInput').value.trim(),
+                mensajeEn: document.getElementById('mensajeEnInput').value.trim(),
+                fecha: document.getElementById('fechaInput').value.trim(),
+                activa: document.getElementById('activaCheck').checked,
+                esUrgente: document.getElementById('urgenteCheck').checked
+            };
+
+            if (modoEdicion) {
+                // Editar existente
+                const key = document.getElementById('alertaKey').value;
+                const id = parseInt(document.getElementById('alertaId').value);
+                alerta.id = id;
+
+                alertasRef.child(key).update(alerta)
+                    .then(() => {
+                        mostrarToast('Alerta actualizada correctamente', 'success');
+                        modalAlerta.hide();
+                    })
+                    .catch(error => {
+                        mostrarToast('Error al actualizar: ' + error.message, 'danger');
+                    })
+                    .finally(() => {
+                        btnGuardar.disabled = false;
+                        btnGuardar.innerHTML = '<i class="fas fa-save"></i> Guardar Alerta';
+                    });
+            } else {
+                // Crear nueva
+                const nuevoId = todasLasAlertas.length > 0 ? Math.max(...todasLasAlertas.map(a => a.id)) + 1 : 1;
+                const nuevoKey = `alerta_${String(nuevoId).padStart(3, '0')}`;
+                alerta.id = nuevoId;
+
+                alertasRef.child(nuevoKey).set(alerta)
+                    .then(() => {
+                        mostrarToast('Alerta creada correctamente', 'success');
+                        modalAlerta.hide();
+                    })
+                    .catch(error => {
+                        mostrarToast('Error al crear: ' + error.message, 'danger');
+                    })
+                    .finally(() => {
+                        btnGuardar.disabled = false;
+                        btnGuardar.innerHTML = '<i class="fas fa-save"></i> Guardar Alerta';
+                    });
+            }
+        }
+
+        function toggleActiva(key, estadoActual) {
+            alertasRef.child(key).update({ activa: !estadoActual })
+                .then(() => {
+                    mostrarToast(`Alerta ${!estadoActual ? 'activada' : 'desactivada'}`, 'info');
+                })
+                .catch(error => {
+                    mostrarToast('Error: ' + error.message, 'danger');
+                });
+        }
+
+        function eliminarAlerta(key, titulo) {
+            if (!confirm(`¿Estás seguro de eliminar la alerta "${titulo}"?\n\nEsta acción no se puede deshacer.`)) {
+                return;
+            }
+
+            alertasRef.child(key).remove()
+                .then(() => {
+                    mostrarToast('Alerta eliminada correctamente', 'success');
+                })
+                .catch(error => {
+                    mostrarToast('Error al eliminar: ' + error.message, 'danger');
+                });
+        }
+
+        // ========== UTILITY FUNCTIONS ==========
+        function actualizarEstadoConexion(conectado) {
+            const badge = document.getElementById('connectionStatus');
+            if (conectado) {
+                badge.className = 'connection-badge bg-success';
+                badge.innerHTML = '<i class="fas fa-check-circle"></i> Conectado';
+            } else {
+                badge.className = 'connection-badge bg-danger';
+                badge.innerHTML = '<i class="fas fa-times-circle"></i> Desconectado';
+            }
+        }
+
+        function actualizarUltimaActualizacion() {
+            const now = new Date();
+            const hora = now.toLocaleTimeString('es-MX', { hour: '2-digit', minute: '2-digit' });
+            document.getElementById('lastUpdate').textContent = hora;
+        }
+
+        function mostrarToast(mensaje, tipo = 'info') {
+            const bgClass = tipo === 'success' ? 'bg-success' : tipo === 'danger' ? 'bg-danger' : tipo === 'warning' ? 'bg-warning' : 'bg-info';
+            
+            const toastHtml = `
+                <div class="toast align-items-center text-white ${bgClass} border-0" role="alert">
+                    <div class="d-flex">
+                        <div class="toast-body">
+                            <i class="fas fa-${tipo === 'success' ? 'check-circle' : tipo === 'danger' ? 'exclamation-circle' : 'info-circle'}"></i>
+                            ${mensaje}
+                        </div>
+                        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+                    </div>
+                </div>
+            `;
+
+            const container = document.getElementById('toastContainer');
+            container.insertAdjacentHTML('beforeend', toastHtml);
+            
+            const toastElement = container.lastElementChild;
+            const toast = new bootstrap.Toast(toastElement, { delay: 3000 });
+            toast.show();
+
+            toastElement.addEventListener('hidden.bs.toast', () => {
+                toastElement.remove();
+            });
+        }
+    </script>
+</body>
+</html>

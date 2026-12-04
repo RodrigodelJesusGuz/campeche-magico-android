@@ -1,0 +1,587 @@
+╔═══════════════════════════════════════════════════════════════════════════════╗
+║                   INVENTARIO DE UBICACIONES - CAMPECHE MÁGICO                 ║
+║                          Actualización de Coordenadas GPS                     ║
+╚═══════════════════════════════════════════════════════════════════════════════╝
+
+TOTAL DE UBICACIONES CON GPS: 68 ubicaciones
+Fecha de generación: 04/12/2025
+
+INSTRUCCIONES PARA ACTUALIZACIÓN:
+1. Busca cada ubicación en Google Maps
+2. Obtén el link de Google Maps (formato: https://maps.google.com/?q=LAT,LNG)
+3. Pega el link en la línea "└─ Google Maps:"
+4. Cuando termines, envía este archivo completo de vuelta
+5. Procesaré todos los cambios automáticamente
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: MUNICIPIOS (13 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[MUN_001] San Francisco de Campeche
+├─ Descripción: La capital del estado, ciudad amurallada y Patrimonio UNESCO
+├─ Coordenadas actuales: 19.8301, -90.5349
+├─ Archivo: MunicipioRepository.kt (línea ~15)
+└─ Google Maps: [https://maps.app.goo.gl/RWLSt2eGAw6UnXwi8 ]
+
+[MUN_002] Ciudad del Carmen
+├─ Descripción: Puerto petrolero en la Isla del Carmen
+├─ Coordenadas actuales: 18.6465, -91.8320
+├─ Archivo: MunicipioRepository.kt (línea ~25)
+└─ Google Maps: [https://maps.app.goo.gl/RY7SPBQJ6K5Duna99]
+
+[MUN_003] Calakmul
+├─ Descripción: Hogar de la zona arqueológica maya de Calakmul
+├─ Coordenadas actuales: 18.1056, -89.8147
+├─ Archivo: MunicipioRepository.kt (línea ~35)
+└─ Google Maps: [https://maps.app.goo.gl/tMRci9AopZH6H35DA ]
+
+[MUN_004] Candelaria
+├─ Descripción: Municipio selvático con ríos navegables
+├─ Coordenadas actuales: 18.1667, -91.0500
+├─ Archivo: MunicipioRepository.kt (línea ~45)
+└─ Google Maps: [https://maps.app.goo.gl/7whQZjAAYRbjK3Rr6]
+
+[MUN_005] Champotón
+├─ Descripción: Puerto histórico de la batalla de 1517
+├─ Coordenadas actuales: 19.3500, -90.7167
+├─ Archivo: MunicipioRepository.kt (línea ~55)
+└─ Google Maps: [https://maps.app.goo.gl/P7eW2PsLVLxihKwM8]
+
+[MUN_006] Escárcega
+├─ Descripción: Nodo de comunicaciones terrestres
+├─ Coordenadas actuales: 18.6097, -90.7361
+├─ Archivo: MunicipioRepository.kt (línea ~65)
+└─ Google Maps: [https://maps.app.goo.gl/FETFjGuJDHT1pVUHA]
+
+[MUN_007] Hecelchakán
+├─ Descripción: Producción de sombreros de jipi y bordados
+├─ Coordenadas actuales: 20.1667, -90.1333
+├─ Archivo: MunicipioRepository.kt (línea ~75)
+└─ Google Maps: [https://maps.app.goo.gl/nECU8d6eEY4zZKKo7]
+
+[MUN_008] Hopelchén
+├─ Descripción: Famoso por grutas, cenotes y zona Hochob
+├─ Coordenadas actuales: 19.7500, -89.8333
+├─ Archivo: MunicipioRepository.kt (línea ~85)
+└─ Google Maps: [https://maps.app.goo.gl/Y5SP5S89VKMVefmY9]
+
+[MUN_009] Palizada
+├─ Descripción: Pueblo Mágico a orillas del río
+├─ Coordenadas actuales: 18.2500, -92.0833
+├─ Archivo: MunicipioRepository.kt (línea ~95)
+└─ Google Maps: [https://maps.app.goo.gl/ZLeLGv5nsMGQCEQj8]
+
+[MUN_010] Tenabo
+├─ Descripción: Haciendas coloniales y tradiciones mayas
+├─ Coordenadas actuales: 20.0333, -90.2500
+├─ Archivo: MunicipioRepository.kt (línea ~105)
+└─ Google Maps: [https://maps.app.goo.gl/G5bGGWk2Ju4SBHoj6]
+
+[MUN_011] Calkiní
+├─ Descripción: Capital artesanal de Campeche
+├─ Coordenadas actuales: 20.3667, -90.0500
+├─ Archivo: MunicipioRepository.kt (línea ~115)
+└─ Google Maps: [https://maps.app.goo.gl/xcfpJiM6LxiUbQDw5]
+
+[MUN_012] Dzitbalché
+├─ Descripción: Municipio con haciendas henequeneras
+├─ Coordenadas actuales: 20.3167, -89.9833
+├─ Archivo: MunicipioRepository.kt (línea ~125)
+└─ Google Maps: [https://maps.app.goo.gl/dmnGoQk64ceiVBCNA]
+
+[MUN_013] Seybaplaya
+├─ Descripción: Pueblo costero con tradición pesquera
+├─ Coordenadas actuales: 19.6500, -90.7167
+├─ Archivo: MunicipioRepository.kt (línea ~135)
+└─ Google Maps: [https://maps.app.goo.gl/YKdmPKqYjnFuNJY19]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: SITIOS HISTÓRICOS Y TURÍSTICOS (15 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[SITIO_001] Centro Histórico de Campeche
+├─ Municipio: Campeche
+├─ Tipo: Centro Histórico / Patrimonio UNESCO
+├─ Coordenadas actuales: 19.8449, -90.5246
+├─ Archivo: SitioRepository.kt (línea ~24)
+└─ Google Maps: [https://maps.app.goo.gl/Asm7pdqTckPToNHf8]
+
+[SITIO_002] Zona Arqueológica de Calakmul
+├─ Municipio: Calakmul
+├─ Tipo: Zona Arqueológica / Patrimonio UNESCO
+├─ Coordenadas actuales: 18.1056, -89.8147
+├─ Archivo: SitioRepository.kt (línea ~47)
+└─ Google Maps: [https://maps.app.goo.gl/MV3TWzC9tRSizyaE6]
+
+[SITIO_003] Zona Arqueológica de Edzná
+├─ Municipio: Campeche
+├─ Tipo: Zona Arqueológica
+├─ Coordenadas actuales: 19.5944, -90.2342
+├─ Archivo: SitioRepository.kt (línea ~70)
+└─ Google Maps: [https://maps.app.goo.gl/G7kF2GKf6kn1Tzx56]
+
+[SITIO_004] Fuerte de San Miguel
+├─ Municipio: Campeche
+├─ Tipo: Fortaleza / Museo Arqueológico
+├─ Coordenadas actuales: 19.8267, -90.5522
+├─ Archivo: SitioRepository.kt (línea ~93)
+└─ Google Maps: [https://maps.app.goo.gl/GY7WERoToprA95TJ8]
+
+[SITIO_005] Fuerte de San José el Alto
+├─ Municipio: Campeche
+├─ Tipo: Fortaleza / Museo de Barcos y Armas
+├─ Coordenadas actuales: 19.8522, -90.5089
+├─ Archivo: SitioRepository.kt (línea ~116)
+└─ Google Maps: [https://maps.app.goo.gl/kJZg6cCWwaX3e7Gk9]
+
+[SITIO_006] Puerta de Tierra
+├─ Municipio: Campeche
+├─ Tipo: Fortaleza / Muralla / Patrimonio UNESCO
+├─ Coordenadas actuales: 19.8486, -90.5186
+├─ Archivo: SitioRepository.kt (línea ~138)
+└─ Google Maps: [https://maps.app.goo.gl/DonysjSYEEdQU4mb8]
+
+[SITIO_007] Catedral de la Inmaculada Concepción
+├─ Municipio: Campeche
+├─ Tipo: Iglesia / Patrimonio UNESCO
+├─ Coordenadas actuales: 19.8456, -90.5243
+├─ Archivo: SitioRepository.kt (línea ~160)
+└─ Google Maps: [https://maps.app.goo.gl/FaCTmBKEJ91mAGue7]
+
+[SITIO_008] Malecón de Campeche
+├─ Municipio: Campeche
+├─ Tipo: Paseo costero (3.5 km)
+├─ Coordenadas actuales: 19.8336, -90.5394
+├─ Archivo: SitioRepository.kt (línea ~182)
+└─ Google Maps: [https://maps.app.goo.gl/hpzSccfgX1cPK9T29]
+
+[SITIO_009] Hacienda Uayamón
+├─ Municipio: Campeche
+├─ Tipo: Hacienda henequenera s. XVII
+├─ Coordenadas actuales: 19.6833, -90.2167
+├─ Archivo: SitioRepository.kt (línea ~204)
+└─ Google Maps: [https://maps.app.goo.gl/hYX11zGFWfBHKdZB9]
+
+[SITIO_010] Isla de Jaina
+├─ Municipio: Campeche
+├─ Tipo: Zona Arqueológica / Necrópolis maya / Patrimonio
+├─ Coordenadas actuales: 20.2167, -90.4000
+├─ Archivo: SitioRepository.kt (línea ~226)
+└─ Google Maps: [https://maps.app.goo.gl/G7uoL5n1JqeMpbrs8]
+
+[SITIO_011] Grutas de Xtacumbilxunaan
+├─ Municipio: Hopelchén
+├─ Tipo: Sistema de cavernas
+├─ Coordenadas actuales: 19.8000, -89.7500
+├─ Archivo: SitioRepository.kt (línea ~248)
+└─ Google Maps: [https://maps.app.goo.gl/Vm3zPaZGvcnexDfr5]
+
+[SITIO_012] Reserva de la Biosfera de Calakmul
+├─ Municipio: Calakmul
+├─ Tipo: Reserva Natural / Patrimonio Mixto UNESCO
+├─ Coordenadas actuales: 18.3333, -89.6667
+├─ Archivo: SitioRepository.kt (línea ~271)
+└─ Google Maps: [https://maps.app.goo.gl/yd714kTo1hypBiC17]
+
+[SITIO_013] Palizada (Pueblo Mágico)
+├─ Municipio: Palizada
+├─ Tipo: Pueblo Mágico
+├─ Coordenadas actuales: 18.2544, -92.0897
+├─ Archivo: SitioRepository.kt (línea ~294)
+└─ Google Maps: [https://maps.app.goo.gl/Brq2LwdrtDoHB5rk8]
+
+[SITIO_014] Isla Aguada
+├─ Municipio: Ciudad del Carmen
+├─ Tipo: Pueblo pesquero / Playa
+├─ Coordenadas actuales: 18.7667, -91.5333
+├─ Archivo: SitioRepository.kt (línea ~317)
+└─ Google Maps: [https://maps.app.goo.gl/mDBN9titRiqw8dn69]
+
+[SITIO_015] Reserva de Los Petenes
+├─ Municipio: Campeche
+├─ Tipo: Reserva Natural / Patrimonio UNESCO
+├─ Coordenadas actuales: 20.4167, -90.4167
+├─ Archivo: SitioRepository.kt (línea ~340)
+└─ Google Maps: [https://maps.app.goo.gl/nXz2JaEa1UQmuQAD9]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: PLAYAS (10 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[PLAYA_001] Playa Bonita
+├─ Municipio: Campeche
+├─ Descripción: Playa tranquila con arena dorada
+├─ Coordenadas actuales: 19.7833, -90.5667
+├─ Archivo: PlayaRepository.kt (línea ~21)
+└─ Google Maps: [https://maps.app.goo.gl/WRamve3xLYZrdNj66]
+
+[PLAYA_002] Sabancuy
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Pueblo pesquero con hermosa playa
+├─ Coordenadas actuales: 18.9667, -91.1833
+├─ Archivo: PlayaRepository.kt (línea ~39)
+└─ Google Maps: [https://maps.app.goo.gl/xdieCkSFuzmeeuES6]
+
+[PLAYA_003] Champotón
+├─ Municipio: Champotón
+├─ Descripción: Playa histórica batalla 1517
+├─ Coordenadas actuales: 19.3500, -90.7167
+├─ Archivo: PlayaRepository.kt (línea ~57)
+└─ Google Maps: [https://maps.app.goo.gl/yiP1bzm3fMb3AXp69]
+
+[PLAYA_004] Seybaplaya
+├─ Municipio: Seybaplaya
+├─ Descripción: Pueblo costero con playa familiar
+├─ Coordenadas actuales: 19.6500, -90.7167
+├─ Archivo: PlayaRepository.kt (línea ~75)
+└─ Google Maps: [https://maps.app.goo.gl/q6DRLoprszxrz87e6]
+
+[PLAYA_005] Isla Aguada
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Entre Golfo y Laguna de Términos
+├─ Coordenadas actuales: 18.7667, -91.5333
+├─ Archivo: PlayaRepository.kt (línea ~94)
+└─ Google Maps: [https://maps.app.goo.gl/U5Kf2Fogayw9A4rK6]
+
+[PLAYA_006] Playa Xicalango
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Playa virgen con dunas
+├─ Coordenadas actuales: 18.6000, -91.8000
+├─ Archivo: PlayaRepository.kt (línea ~112)
+└─ Google Maps: [https://maps.app.goo.gl/FACZPsjsCDZqyGgd7]
+
+[PLAYA_007] Punta Xen
+├─ Municipio: Champotón
+├─ Descripción: Playa cerca de Champotón
+├─ Coordenadas actuales: 19.3333, -90.7500
+├─ Archivo: PlayaRepository.kt (línea ~129)
+└─ Google Maps: [https://maps.app.goo.gl/v3N9LB2WwtMo48aE9]
+
+[PLAYA_008] Playa Norte - Ciudad del Carmen
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Playa urbana con malecón moderno
+├─ Coordenadas actuales: 18.6667, -91.8167
+├─ Archivo: PlayaRepository.kt (línea ~147)
+└─ Google Maps: [https://maps.app.goo.gl/14ZgyZ1ptektYEd5A]
+
+[PLAYA_009] Laguna de Términos
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Sistema lagunar más grande de México
+├─ Coordenadas actuales: 18.6000, -91.6667
+├─ Archivo: PlayaRepository.kt (línea ~165)
+└─ Google Maps: [https://maps.app.goo.gl/YuPgs4DT4Vvy8hin8]
+
+[PLAYA_010] Reserva de Los Petenes (Costa)
+├─ Municipio: Campeche
+├─ Descripción: Manglares y cenotes encuentran el mar
+├─ Coordenadas actuales: 20.4167, -90.4167
+├─ Archivo: PlayaRepository.kt (línea ~184)
+└─ Google Maps: [https://maps.app.goo.gl/ykYiYTMiAehsC5K19]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: HOTELES (10 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[HOTEL_001] Hotel Plaza Campeche
+├─ Municipio: Campeche
+├─ Descripción: Hotel boutique en centro histórico
+├─ Coordenadas actuales: 19.8467, -90.5289
+├─ Archivo: HotelRepository.kt (línea ~22)
+└─ Google Maps: [https://maps.app.goo.gl/8AccbcUYr8J3G1f46]
+
+[HOTEL_002] Hotel Socaire
+├─ Municipio: Campeche
+├─ Descripción: Hotel moderno con alberca
+├─ Coordenadas actuales: 19.8301, -90.5349
+├─ Archivo: HotelRepository.kt (línea ~35)
+└─ Google Maps: [https://maps.app.goo.gl/r43u3cvrBVYoTdfF7]
+
+[HOTEL_003] Hotel Francis Drake
+├─ Municipio: Campeche
+├─ Descripción: Hotel histórico colonial
+├─ Coordenadas actuales: 19.8453, -90.5312
+├─ Archivo: HotelRepository.kt (línea ~48)
+└─ Google Maps: [https://maps.app.goo.gl/pxmB9g1GQjV4yQ697]
+
+[HOTEL_004] Hotel del Paseo
+├─ Municipio: Campeche
+├─ Descripción: Hotel económico céntrico
+├─ Coordenadas actuales: 19.8489, -90.5276
+├─ Archivo: HotelRepository.kt (línea ~61)
+└─ Google Maps: [https://maps.app.goo.gl/aZuWZfG5CEHCrXX57]
+
+[HOTEL_005] Ocean View Hotel Campeche
+├─ Municipio: Campeche
+├─ Descripción: Frente al malecón
+├─ Coordenadas actuales: 19.8512, -90.5354
+├─ Archivo: HotelRepository.kt (línea ~74)
+└─ Google Maps: [https://maps.app.goo.gl/1GkCWzLwF8WAQALG7]
+
+[HOTEL_006] Eurohotel
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Hotel ejecutivo
+├─ Coordenadas actuales: 18.6448, -91.8272
+├─ Archivo: HotelRepository.kt (línea ~89)
+└─ Google Maps: [https://maps.app.goo.gl/SgVCz9FT15VSsk9BA]
+
+[HOTEL_007] Hotel del Carmen
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Céntrico cerca del malecón
+├─ Coordenadas actuales: 18.6501, -91.8298
+├─ Archivo: HotelRepository.kt (línea ~102)
+└─ Google Maps: [https://maps.app.goo.gl/uJzWQokxXxnctbYy6]
+
+[HOTEL_008] Hotel Isla del Carmen
+├─ Municipio: Ciudad del Carmen
+├─ Descripción: Hotel económico céntrico
+├─ Coordenadas actuales: 18.6476, -91.8312
+├─ Archivo: HotelRepository.kt (línea ~115)
+└─ Google Maps: [https://maps.app.goo.gl/pCr2HxDLoBW6EoWP9]
+
+[HOTEL_009] Hotel Snook Inn
+├─ Municipio: Champotón
+├─ Descripción: Boutique cerca del río
+├─ Coordenadas actuales: 19.3493, -90.7229
+├─ Archivo: HotelRepository.kt (línea ~130)
+└─ Google Maps: [https://maps.app.goo.gl/Do5eqsc3762tgBiRA]
+
+[HOTEL_010] Hotel Puerta Calakmul
+├─ Municipio: Calakmul
+├─ Descripción: Hotel ecológico cerca zona arqueológica
+├─ Coordenadas actuales: 18.1053, -89.8126
+├─ Archivo: HotelRepository.kt (línea ~145)
+└─ Google Maps: [https://maps.app.goo.gl/CBg1Y4zTFKLiQoJr5]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: CAFETERÍAS (10 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[CAFE_001] Café La Parroquia
+├─ Municipio: Campeche
+├─ Tipo: Cafetería tradicional
+├─ Coordenadas actuales: 19.8456, -90.5298
+├─ Archivo: CafeteriaRepository.kt (línea ~24)
+└─ Google Maps: [https://maps.app.goo.gl/ejcbdgfrzzUHhA5V9]
+
+[CAFE_002] Chocolate Gourmet
+├─ Municipio: Campeche
+├─ Tipo: Chocolatería
+├─ Coordenadas actuales: 19.8472, -90.5286
+├─ Archivo: CafeteriaRepository.kt (línea ~39)
+└─ Google Maps: [https://maps.app.goo.gl/sBfVf1eTq3uh4WRF7]
+
+[CAFE_003] Panadería y Cafetería Colonial
+├─ Municipio: Campeche
+├─ Tipo: Panadería
+├─ Coordenadas actuales: 19.8461, -90.5294
+├─ Archivo: CafeteriaRepository.kt (línea ~54)
+└─ Google Maps: [https://maps.app.goo.gl/aDFRE1Z6wSLi5VD28]
+
+[CAFE_004] Café del Mar
+├─ Municipio: Campeche
+├─ Tipo: Cafetería moderna
+├─ Coordenadas actuales: 19.8503, -90.5341
+├─ Archivo: CafeteriaRepository.kt (línea ~69)
+└─ Google Maps: [https://maps.app.goo.gl/JwgyXVauNydSwHYk6]
+
+[CAFE_005] Desayunos Doña Mary
+├─ Municipio: Campeche
+├─ Tipo: Desayunos tradicionales
+├─ Coordenadas actuales: 19.8445, -90.5310
+├─ Archivo: CafeteriaRepository.kt (línea ~84)
+└─ Google Maps: [https://maps.app.goo.gl/6a6kv2bzN17dtyeT8]
+
+[CAFE_006] Café Olé
+├─ Municipio: Ciudad del Carmen
+├─ Tipo: Cafetería moderna
+├─ Coordenadas actuales: 18.6489, -91.8301
+├─ Archivo: CafeteriaRepository.kt (línea ~101)
+└─ Google Maps: [https://maps.app.goo.gl/EvVLioCdR1pEB5JPA]
+
+[CAFE_007] Panadería La Isla
+├─ Municipio: Ciudad del Carmen
+├─ Tipo: Panadería desde 1985
+├─ Coordenadas actuales: 18.6472, -91.8289
+├─ Archivo: CafeteriaRepository.kt (línea ~116)
+└─ Google Maps: [https://maps.app.goo.gl/TzJzwfBU9pnZvrWWA]
+
+[CAFE_008] Coffee Time
+├─ Municipio: Ciudad del Carmen
+├─ Tipo: Cadena local
+├─ Coordenadas actuales: 18.6456, -91.8278
+├─ Archivo: CafeteriaRepository.kt (línea ~131)
+└─ Google Maps: [https://maps.app.goo.gl/KG6RNDwrmLwXTnsSA]
+
+[CAFE_009] Café del Puerto
+├─ Municipio: Champotón
+├─ Tipo: Vista al río
+├─ Coordenadas actuales: 19.3502, -90.7221
+├─ Archivo: CafeteriaRepository.kt (línea ~147)
+└─ Google Maps: [https://maps.app.goo.gl/1YwPfDxyMGLZwUnKA]
+
+[CAFE_010] Café Maya
+├─ Municipio: Hopelchén
+├─ Tipo: Café orgánico regional
+├─ Coordenadas actuales: 19.7481, -89.8458
+├─ Archivo: CafeteriaRepository.kt (línea ~165)
+└─ Google Maps: [https://maps.app.goo.gl/vDXHFyLejz1yyJsS7]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: ESTACIONES TREN MAYA (7 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[TREN_001] Estación Campeche
+├─ Municipio: Campeche
+├─ Descripción: Estación principal en la capital
+├─ Coordenadas actuales: 19.8301, -90.5349
+├─ Archivo: TrenMayaRepository.kt (línea ~20)
+└─ Google Maps: [https://maps.app.goo.gl/4peca7ki7NBwXCP19]
+
+[TREN_002] Estación Tenabo
+├─ Municipio: Tenabo
+├─ Descripción: Municipio tranquilo colonial
+├─ Coordenadas actuales: 20.0361, -90.2267
+├─ Archivo: TrenMayaRepository.kt (línea ~35)
+└─ Google Maps: [https://maps.app.goo.gl/aFHM93oX1yhQghMv6]
+
+[TREN_003] Estación Hecelchakán
+├─ Municipio: Hecelchakán
+├─ Descripción: Productor de artesanías
+├─ Coordenadas actuales: 20.1667, -90.1333
+├─ Archivo: TrenMayaRepository.kt (línea ~50)
+└─ Google Maps: [https://maps.app.goo.gl/F41CYFE8TeQoSxrA6]
+
+[TREN_004] Estación Calkiní
+├─ Municipio: Calkiní
+├─ Descripción: Riqueza cultural y gastronómica
+├─ Coordenadas actuales: 20.3667, -90.0500
+├─ Archivo: TrenMayaRepository.kt (línea ~65)
+└─ Google Maps: [https://maps.app.goo.gl/BDvUE9CUZmABTqXd9]
+
+[TREN_005] Estación Bolonchén de Rejón (no existe esta ubicación hay que eliminarla)
+├─ Municipio: Hopelchén
+├─ Descripción: Puerta a Grutas Xtacumbilxunaan
+├─ Coordenadas actuales: 19.9333, -89.5333
+├─ Archivo: TrenMayaRepository.kt (línea ~80)
+└─ Google Maps: [COLOCAR LINK AQUÍ] 
+
+[TREN_006] Estación Edzná
+├─ Municipio: Campeche
+├─ Descripción: Ramal a zona arqueológica
+├─ Coordenadas actuales: 19.5953, -90.2333
+├─ Archivo: TrenMayaRepository.kt (línea ~95)
+└─ Google Maps: [https://maps.app.goo.gl/2Bzcz9f1F9W9VJne6]
+
+[TREN_007] Estación Calakmul
+├─ Municipio: Calakmul
+├─ Descripción: Terminal cerca zona arqueológica UNESCO
+├─ Coordenadas actuales: 18.1053, -89.8136
+├─ Archivo: TrenMayaRepository.kt (línea ~110)
+└─ Google Maps: [https://maps.app.goo.gl/miWEsmkmvE6YvjK37]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+CATEGORÍA: TERMINALES DE AUTOBUSES (3 ubicaciones)
+═══════════════════════════════════════════════════════════════════════════════
+
+[BUS_001] Terminal ADO Campeche
+├─ Municipio: Campeche
+├─ Dirección: Av. Gobernadores #289, Col. Área Ah
+├─ Coordenadas actuales: 19.8301, -90.5349
+├─ Archivo: AutobusRepository.kt (línea ~21)
+└─ Google Maps: [https://maps.app.goo.gl/oZZjqyANf9LNy89n8]
+
+[BUS_002] Terminal ADO Ciudad del Carmen
+├─ Municipio: Ciudad del Carmen
+├─ Dirección: Calle 31 esquina con Calle 56
+├─ Coordenadas actuales: 18.6447, -91.8286
+├─ Archivo: AutobusRepository.kt (línea ~33)
+└─ Google Maps: [https://maps.app.goo.gl/g1ZNrjdvSPzBsJvy6]
+
+[BUS_003] Terminal Champotón
+├─ Municipio: Champotón
+├─ Dirección: Calle 30 s/n, Centro
+├─ Coordenadas actuales: 19.3500, -90.7167
+├─ Archivo: AutobusRepository.kt (línea ~45)
+└─ Google Maps: [https://maps.app.goo.gl/6fJLDdcAPNUrC4tj8]
+
+
+═══════════════════════════════════════════════════════════════════════════════
+RESUMEN DE UBICACIONES POR CATEGORÍA
+═══════════════════════════════════════════════════════════════════════════════
+
+├─ Municipios: 13 ubicaciones
+├─ Sitios Históricos/Turísticos: 15 ubicaciones
+├─ Playas: 10 ubicaciones
+├─ Hoteles: 10 ubicaciones
+├─ Cafeterías: 10 ubicaciones
+├─ Estaciones Tren Maya: 7 ubicaciones
+└─ Terminales de Autobuses: 3 ubicaciones
+
+TOTAL: 68 ubicaciones con coordenadas GPS
+
+
+═══════════════════════════════════════════════════════════════════════════════
+NOTAS IMPORTANTES
+═══════════════════════════════════════════════════════════════════════════════
+
+1. ELEMENTOS SIN COORDENADAS (no requieren actualización):
+   - Restaurantes (10) - Solo tienen municipioId, no coordenadas GPS
+   - Sitios de Taxi (6) - Solo ubicación textual
+   - Rutas Temáticas (6) - Solo referencias a otros sitios
+   - Apps de Transporte (3) - No requieren ubicación física
+
+2. FORMATO DEL LINK DE GOOGLE MAPS:
+   - Busca el lugar en Google Maps
+   - Click derecho > "Compartir" o "Share"
+   - Copia el link (formato: https://maps.google.com/?q=19.8301,-90.5349)
+   - Pégalo en la línea "└─ Google Maps:"
+
+3. PRIORIDAD DE ACTUALIZACIÓN:
+   ⭐⭐⭐ ALTA: Sitios Históricos, Playas, Zonas Arqueológicas
+   ⭐⭐ MEDIA: Municipios, Estaciones Tren Maya, Terminales
+   ⭐ BAJA: Hoteles, Cafeterías (probablemente correctas)
+
+4. UBICACIONES DUPLICADAS:
+   - Algunas ubicaciones aparecen en múltiples categorías
+   - Ejemplo: Isla Aguada (SITIO_014 y PLAYA_005)
+   - Actualiza ambas con las mismas coordenadas
+
+5. COORDENADAS SOSPECHOSAS (verificar con cuidado):
+   - Municipios pequeños pueden tener coordenadas aproximadas del centro
+   - Reservas naturales tienen coordenadas de centro/entrada
+   - Playas pueden necesitar coordenadas de acceso principal
+
+
+═══════════════════════════════════════════════════════════════════════════════
+INSTRUCCIONES FINALES
+═══════════════════════════════════════════════════════════════════════════════
+
+✅ CUANDO TERMINES:
+1. Guarda este archivo
+2. Envíamelo completo con todos los links de Google Maps
+3. Procesaré automáticamente TODAS las actualizaciones
+4. Verificaré que los links sean válidos
+5. Extraeré las coordenadas de los links
+6. Actualizaré todos los archivos de repositorio
+
+⚠️ IMPORTANTE:
+- No borres ninguna línea de este archivo
+- Solo agrega los links de Google Maps donde dice [COLOCAR LINK AQUÍ]
+- Si no encuentras una ubicación, déjala con [NO ENCONTRADO]
+- Puedes agregar comentarios adicionales si es necesario
+
+
+═══════════════════════════════════════════════════════════════════════════════
+FIN DEL INVENTARIO
+═══════════════════════════════════════════════════════════════════════════════
+
+Generado automáticamente por Claude Code
+Fecha: 04/12/2025
+Versión: 1.0

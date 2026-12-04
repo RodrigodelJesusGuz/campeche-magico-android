@@ -1,0 +1,408 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Magical Campeche</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_sites">Sites</string>
+    <string name="nav_info">For You</string>
+    <string name="nav_movilidad">Mobility</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Magical Campeche</string>
+    <string name="home_subtitle">Discover the magic of the Mexican Caribbean</string>
+    <string name="section_upcoming_events">Upcoming Events</string>
+    <string name="section_recommended_restaurants">Recommended Restaurants</string>
+    <string name="section_special_events">Special Events</string>
+    <string name="section_interesting_fact">Interesting Fact</string>
+    <string name="section_urgent_alerts">Urgent Alerts</string>
+    <string name="section_notices">Notices</string>
+    <string name="section_discover">Discover Campeche</string>
+    <string name="section_interesting_facts">Interesting Facts about Campeche</string>
+    <string name="section_alerts">Alerts and Notices</string>
+    <string name="ver_mas">See more</string>
+    <string name="featured_event">FEATURED</string>
+
+    <!-- Cupones/Promociones -->
+    <string name="available_promotions">Available Promotions</string>
+    <string name="tap_to_view_details">Tap to view details</string>
+    <string name="view_details">View details</string>
+    <string name="valid_until">Valid until</string>
+    <string name="got_it">Got it</string>
+    <string name="close">Close</string>
+    <string name="promotions">Promotions</string>
+
+    <!-- Quick Access -->
+    <string name="quick_history">History</string>
+    <string name="quick_routes">Routes</string>
+    <string name="quick_beaches">Beaches</string>
+    <string name="quick_crafts">Crafts</string>
+
+    <!-- Municipios Screen -->
+    <string name="municipios_title">Campeche Municipalities</string>
+    <string name="see_details">See details</string>
+    <string name="municipio_not_found">Municipality not found</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="visit_municipality">Visit %1$s, Campeche\n\n%2$s</string>
+    <string name="stop">Stop</string>
+    <string name="narrate">Narrate</string>
+    <string name="view_on_map">View on map</string>
+    <string name="campeche_mexico">Campeche, Mexico</string>
+    <string name="about_municipality">About %1$s</string>
+    <string name="sites_of_interest_count">Sites of Interest (%1$d)</string>
+    <string name="restaurants_count">Restaurants (%1$d)</string>
+
+    <!-- Sites Screen -->
+    <string name="sitios_title">Sites of Interest</string>
+    <string name="tab_historia">History</string>
+    <string name="tab_sitios">Sites</string>
+    <string name="tab_playas">Beaches</string>
+    <string name="tab_rutas">Routes</string>
+    <string name="difficulty_easy">Easy</string>
+    <string name="difficulty_moderate">Moderate</string>
+    <string name="difficulty_hard">Hard</string>
+    <string name="view_full_itinerary">View full itinerary</string>
+
+    <!-- Common -->
+    <string name="rating">Rating</string>
+    <string name="location">Location</string>
+    <string name="descripcion">Description</string>
+    <string name="caracteristicas">Features</string>
+    <string name="horario">Schedule</string>
+    <string name="costo">Cost</string>
+
+    <!-- For Your Trip Screen -->
+    <string name="para_tu_viaje_title">For Your Trip</string>
+    <string name="tab_artesanias">Crafts</string>
+    <string name="tab_gastronomia">Gastronomy</string>
+    <string name="tab_festividades">Festivities</string>
+
+    <!-- Crafts -->
+    <string name="about_craft">About this craft</string>
+    <string name="where_to_buy">Where to buy</string>
+    <string name="artisans">Artisans</string>
+    <string name="craft_tip">Tip: When buying crafts, look for authenticity certification or buy directly from artisans to support local communities.</string>
+
+    <!-- Gastronomy -->
+    <string name="gastronomia_header">Flavors of Campeche</string>
+    <string name="gastronomia_subtitle">Discover the traditional dishes that make Campeche cuisine unique</string>
+    <string name="ingredientes_principales">Main ingredients:</string>
+    <string name="categoria_plato_fuerte">Main Course</string>
+    <string name="categoria_postre">Dessert</string>
+    <string name="categoria_bebida">Beverage</string>
+    <string name="categoria_entrada">Appetizer</string>
+    <string name="categoria_antojito">Snack</string>
+
+    <!-- Festivities -->
+    <string name="festividades_header">Campeche Festivities</string>
+    <string name="festividades_subtitle">Celebrate with us the most important traditions of the year</string>
+    <string name="actividades_principales">Main activities:</string>
+    <string name="y_mas_actividades">And %1$d more activities…</string>
+    <string name="more_activities">And %1$d more activities…</string>
+    <string name="importancia_internacional">International</string>
+    <string name="importancia_nacional">National</string>
+    <string name="importancia_estatal">State</string>
+    <string name="importancia_local">Local</string>
+
+    <!-- Emergencies -->
+    <string name="emergencias">Emergencies</string>
+    <string name="numeros_emergencia">🚨 Emergency Numbers</string>
+    <string name="emergency_number">Single Emergency Number</string>
+    <string name="call_911">Dial 911 for any emergency</string>
+    <string name="llamar">Call</string>
+
+    <!-- Mobility Screen -->
+    <string name="movilidad_title">Mobility in Campeche</string>
+    <string name="movilidad_subtitle">Transportation options for your trip</string>
+
+    <!-- Mayan Train -->
+    <string name="seccion_tren_maya">Mayan Train</string>
+    <string name="tren_maya_intro">The Mayan Train is a railway project that connects the main tourist destinations in southeastern Mexico, facilitating access to archaeological sites, paradisiacal beaches, and colonial cities.</string>
+    <string name="tren_maya_beneficios_title">Tourism Benefits</string>
+    <string name="tren_maya_beneficios">Improved connectivity between states, direct access to archaeological sites like Calakmul and Edzná, promotion of sustainable tourism, and regional economic development.</string>
+    <string name="estaciones_en_campeche">Stations in Campeche</string>
+    <string name="total_estaciones">%1$d stations</string>
+    <string name="municipio">Municipality:</string>
+    <string name="atractivos_cercanos">Nearby attractions:</string>
+    <string name="conexiones">Connections:</string>
+    <string name="mapa_ruta_title">Route Map</string>
+    <string name="ver_mapa_completo">View full map</string>
+    <string name="informacion_practica">Practical Information</string>
+    <string name="horarios">Schedules</string>
+    <string name="horarios_placeholder">Check updated schedules on the official Mayan Train website</string>
+    <string name="costos">Costs</string>
+    <string name="costos_placeholder">Prices vary depending on route and service class. Check current rates on the official website.</string>
+    <string name="comprar_boletos">How to Buy Tickets</string>
+    <string name="comprar_boletos_desc">You can purchase your tickets online through the official Mayan Train website or at station ticket offices.</string>
+    <string name="visitar_sitio_oficial">Visit Official Website</string>
+    <string name="conexiones_estados">Connections with Other States</string>
+    <string name="conexiones_estados_desc">The Mayan Train connects Campeche with Yucatán, Quintana Roo, Tabasco, and Chiapas, making it easy to travel throughout the entire southeastern Mexican region.</string>
+    <string name="servicios_bordo">Onboard Services</string>
+    <string name="servicios_bordo_desc">Comfortable seats, air conditioning, wifi, cafeteria, restrooms, luggage space, and personalized attention.</string>
+    <string name="recomendaciones_viajeros">Recommendations</string>
+    <string name="recomendaciones_desc">Buy your tickets in advance, arrive early at the station, bring official identification, and check baggage policies.</string>
+
+    <!-- Taxis -->
+    <string name="seccion_taxis">Taxis &amp; Transportation Apps</string>
+    <string name="sitios_taxi_title">Taxi Stands</string>
+    <string name="apps_transporte_title">Transportation Apps</string>
+    <string name="apps_disponibles">Apps available in Campeche:</string>
+    <string name="uber_desc">Available in Campeche city and Ciudad del Carmen</string>
+    <string name="didi_desc">Expanding service in major cities</string>
+    <string name="indriver_desc">Option to negotiate fare directly with driver</string>
+    <string name="taxis_certificados">Certified local taxis and authorized stands</string>
+    <string name="tarifas_aprox_title">Approximate Fares</string>
+    <string name="tarifa_aeropuerto_centro">Airport - Downtown: $150 - $200 MXN</string>
+    <string name="tarifa_terminal_centro">ADO Terminal - Downtown: $80 - $120 MXN</string>
+    <string name="tarifa_zona_hoteles">Hotel Zone - Historic Center: $100 - $150 MXN</string>
+    <string name="tarifas_disclaimer">*Reference fares, may vary by distance and time</string>
+
+    <!-- Buses -->
+    <string name="seccion_autobuses">Buses</string>
+    <string name="terminales_principales">Main Terminals</string>
+    <string name="lineas_autobuses">Bus Lines</string>
+    <string name="ado_desc">First class with routes throughout the peninsula and southeast</string>
+    <string name="au_desc">United Buses - Second class service</string>
+    <string name="sur_desc">Local routes between Campeche municipalities</string>
+    <string name="rutas_principales">Main Routes</string>
+    <string name="ruta_merida">Campeche - Mérida (approx. 2.5 hrs)</string>
+    <string name="ruta_carmen">Campeche - Ciudad del Carmen (approx. 3 hrs)</string>
+    <string name="ruta_villahermosa">Campeche - Villahermosa (approx. 6 hrs)</string>
+    <string name="ruta_cancun">Campeche - Cancún (approx. 6-7 hrs)</string>
+    <string name="rutas_locales">Local routes between the 13 municipalities</string>
+    <string name="como_llegar">How to get there</string>
+    <string name="telefono">Phone:</string>
+    <string name="direccion">Address:</string>
+
+    <!-- Airport -->
+    <string name="seccion_aeropuerto">Airport</string>
+    <string name="aeropuerto_nombre">Campeche International Airport</string>
+    <string name="aeropuerto_nombre_oficial">Ing. Alberto Acuña Ongay</string>
+    <string name="codigo_iata">IATA Code: CPE</string>
+    <string name="ubicacion_aeropuerto">Located 8 km from Campeche city center</string>
+    <string name="aerolineas_operan">Operating Airlines</string>
+    <string name="aerolineas_desc">Aeroméxico, Volaris, VivaAerobus and connections to major domestic destinations</string>
+    <string name="destinos_principales">Main Destinations</string>
+    <string name="destinos_desc">Mexico City, Monterrey, Guadalajara and international connections</string>
+    <string name="transporte_aeropuerto_title">Transportation to/from Airport</string>
+    <string name="transporte_taxis_autorizados">Authorized airport taxis</string>
+    <string name="transporte_uber_disponible">Uber and DiDi available</string>
+    <string name="transporte_renta_autos">Car rental services</string>
+    <string name="transporte_shuttle">Shuttle and bus to downtown</string>
+    <string name="como_llegar_aeropuerto">How to get to the airport</string>
+
+    <!-- History Screen -->
+    <string name="journey_through_time">Journey Through Time</string>
+    <string name="from_maya_to_present">From the Mayans to the present day</string>
+    <string name="historical_timeline">Historical Timeline</string>
+    <string name="millennial_history">A Millennial History</string>
+    <string name="millennial_history_desc">Campeche has witnessed more than two thousand years of history. From the majestic Mayan cities to the fortified colonial city, each era has left its mark on this magical land.</string>
+    <string name="tap_to_listen">Tap to listen</string>
+    <string name="tap_fab_to_listen">Tap the floating button to listen to the narration of this historical era</string>
+    <string name="audio_available">Audio available</string>
+
+    <!-- Site Detail Screen -->
+    <string name="site_not_found">Site not found</string>
+    <string name="unesco_world_heritage">UNESCO World Heritage Site</string>
+    <string name="practical_info">Practical Information</string>
+    <string name="schedule">Schedule</string>
+    <string name="cost">Cost</string>
+    <string name="about_this_place">About this place</string>
+    <string name="how_to_get_there">How to get there?</string>
+    <string name="tap_map_button">Tap the map button to see the location on Google Maps</string>
+    <string name="previous">Previous</string>
+    <string name="next">Next</string>
+
+    <!-- Beach Detail Screen -->
+    <string name="beach_not_found">Beach not found</string>
+    <string name="activities">Activities</string>
+    <string name="services">Services</string>
+    <string name="tap_map_button_exact_location">Tap the map button to see the exact location</string>
+
+    <!-- Route Detail Screen -->
+    <string name="description">Description</string>
+    <string name="best_time_to_visit">Best time to visit</string>
+    <string name="recommendations">Recommendations</string>
+    <string name="share_route">Share route</string>
+
+    <!-- MainActivity -->
+    <string name="change_language">Change language</string>
+    <string name="emergency_numbers_header">🚨 Emergency Numbers</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_welcome_title">Welcome to Magical Campeche!</string>
+    <string name="onboarding_welcome_subtitle">Your pocket travel guide</string>
+    <string name="onboarding_welcome_description">Discover the historical, cultural and natural richness of the state of Campeche. Find archaeological sites, paradisiacal beaches, unique gastronomy and much more.</string>
+    <string name="onboarding_continue">Continue</string>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_finish">Get Started</string>
+
+    <string name="onboarding_municipality_title">Which municipality are you in?</string>
+    <string name="onboarding_municipality_subtitle">This will help us give you better recommendations</string>
+    <string name="onboarding_municipality_description">Select your current location to receive relevant information about nearby restaurants, events and points of interest.</string>
+    <string name="onboarding_select_municipality">Select a municipality</string>
+    <string name="onboarding_not_in_campeche">I\'m not in Campeche</string>
+
+    <!-- Municipalities for Onboarding -->
+    <string name="municipality_campeche">Campeche</string>
+    <string name="municipality_carmen">Carmen (Ciudad del Carmen)</string>
+    <string name="municipality_calakmul">Calakmul</string>
+    <string name="municipality_candelaria">Candelaria</string>
+    <string name="municipality_champoton">Champotón</string>
+    <string name="municipality_escarcega">Escárcega</string>
+    <string name="municipality_hecelchakan">Hecelchakán</string>
+    <string name="municipality_hopelchen">Hopelchén</string>
+    <string name="municipality_palizada">Palizada</string>
+    <string name="municipality_tenabo">Tenabo</string>
+    <string name="municipality_calkini">Calkiní</string>
+    <string name="municipality_dzitbalche">Dzitbalché</string>
+    <string name="municipality_seybaplaya">Seybaplaya</string>
+
+    <!-- Onboarding - Recommendations Assistant -->
+    <string name="onboarding_assistance_title">Do you need help with anything?</string>
+    <string name="onboarding_assistance_subtitle">I can recommend places based on your needs</string>
+    <string name="onboarding_assistance_hotel">Looking for a hotel</string>
+    <string name="onboarding_assistance_dinner">Want to have dinner</string>
+    <string name="onboarding_assistance_cafe">Looking for a café</string>
+    <string name="onboarding_assistance_taxi">Need a taxi</string>
+    <string name="onboarding_assistance_activities">What is there to do?</string>
+    <string name="onboarding_assistance_no_help">I don\'t need help now</string>
+
+    <!-- Recommendations - Hotels -->
+    <string name="onboarding_hotels_title">Recommended Hotels</string>
+    <string name="onboarding_hotels_subtitle">In %s</string>
+    <string name="onboarding_hotel_view_location">View location</string>
+    <string name="onboarding_hotel_call">Call</string>
+    <string name="onboarding_see_more_hotels">See more hotels</string>
+    <string name="onboarding_price_low">$</string>
+    <string name="onboarding_price_medium">$$</string>
+    <string name="onboarding_price_high">$$$</string>
+
+    <!-- Recommendations - Restaurants -->
+    <string name="onboarding_restaurants_title">Recommended Restaurants</string>
+    <string name="onboarding_restaurants_subtitle">For dinner in %s</string>
+    <string name="onboarding_see_more_restaurants">See more restaurants</string>
+
+    <!-- Recommendations - Cafés -->
+    <string name="onboarding_cafes_title">Cafés and Breakfast</string>
+    <string name="onboarding_cafes_subtitle">In %s</string>
+    <string name="onboarding_see_more_cafes">See more cafés</string>
+
+    <!-- Recommendations - Taxis -->
+    <string name="onboarding_taxis_title">Taxi Service</string>
+    <string name="onboarding_taxis_subtitle">In %s</string>
+    <string name="onboarding_taxi_apps_title">Available Apps</string>
+    <string name="onboarding_taxi_sites_title">Taxi Stands</string>
+
+    <!-- Recommendations - Activities -->
+    <string name="onboarding_activities_title">Things to Do</string>
+    <string name="onboarding_activities_subtitle">In %s</string>
+    <string name="onboarding_upcoming_events">Upcoming Events</string>
+    <string name="onboarding_points_of_interest">Points of Interest</string>
+    <string name="onboarding_see_more_activities">Explore more</string>
+
+    <!-- Final Screen -->
+    <string name="onboarding_final_title">All Set!</string>
+    <string name="onboarding_final_subtitle">Enjoy your visit to Campeche</string>
+    <string name="onboarding_final_message">You have everything you need to explore Campeche. You can find more information in the different sections of the app.</string>
+    <string name="onboarding_start_exploring">Start Exploring</string>
+
+    <!-- Assistant Messages -->
+    <string name="onboarding_perfect_message">Perfect! You can explore the app at your own pace</string>
+    <string name="onboarding_no_data_available">No data available for %s at this time</string>
+
+    <!-- Navigation Drawer -->
+    <string name="drawer_tagline">Your pocket travel guide</string>
+    <string name="drawer_open">Open navigation menu</string>
+    <string name="drawer_close">Close navigation menu</string>
+
+    <!-- Drawer - Main Navigation -->
+    <string name="drawer_nav_home">Home</string>
+    <string name="drawer_nav_municipalities">Municipalities</string>
+    <string name="drawer_nav_sites">Sites and Routes</string>
+    <string name="drawer_nav_travel">For Your Trip</string>
+    <string name="drawer_nav_mobility">Mobility</string>
+
+    <!-- Drawer - Citizen Attention -->
+    <string name="drawer_citizen_attention">Campeche Citizen Services</string>
+    <string name="drawer_emergency">Emergency</string>
+    <string name="drawer_emergency_number">911</string>
+    <string name="drawer_public_ministry">Public Ministry</string>
+    <string name="drawer_public_ministry_number">981 811 8000</string>
+    <string name="drawer_tourism">Campeche Tourism</string>
+    <string name="drawer_tourism_number">981 127 3300</string>
+
+    <!-- Drawer - Settings -->
+    <string name="drawer_settings">Settings</string>
+    <string name="drawer_language">Language</string>
+    <string name="drawer_theme">Theme</string>
+    <string name="language_spanish">Español</string>
+    <string name="language_english">English</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_guinda">Burgundy</string>
+    <string name="theme_system">System</string>
+
+    <!-- Drawer - Social Media -->
+    <string name="drawer_follow_us">Follow Us</string>
+    <string name="drawer_facebook">Facebook</string>
+    <string name="drawer_instagram">Instagram</string>
+    <string name="drawer_twitter">X (Twitter)</string>
+
+    <!-- Drawer - Contact and Legal -->
+    <string name="drawer_contact">Contact Us</string>
+    <string name="drawer_about">About</string>
+    <string name="drawer_version">Version %s</string>
+
+    <!-- About Screen -->
+    <string name="about_title">About Magical Campeche</string>
+    <string name="about_version">Version</string>
+    <string name="about_description">Magical Campeche is your perfect companion to explore the state of Campeche, Mexico. Discover the historical, cultural and natural richness of this beautiful region.</string>
+    <string name="about_features_title">Features</string>
+    <string name="about_feature_1">• Information on 13 municipalities</string>
+    <string name="about_feature_2">• Historical and archaeological sites</string>
+    <string name="about_feature_3">• Beaches and themed routes</string>
+    <string name="about_feature_4">• Local gastronomy and crafts</string>
+    <string name="about_feature_5">• Mayan Train information</string>
+    <string name="about_feature_6">• Bilingual support (ES/EN)</string>
+    <string name="about_credits">Credits</string>
+    <string name="about_developed_by">Developed by: Rodrigo GZ</string>
+    <string name="about_year">© 2025 Magical Campeche</string>
+    <string name="about_rights">All rights reserved</string>
+
+    <!-- Contact Email -->
+    <string name="contact_email">contacto@campechemagico.com</string>
+    <string name="contact_subject">Contact from Magical Campeche</string>
+    <string name="contact_chooser_title">Send email</string>
+
+    <!-- Text Zoom System -->
+    <string name="increase_text_size">Increase text size</string>
+    <string name="decrease_text_size">Decrease text size</string>
+    <string name="text_increased">Text increased</string>
+    <string name="text_decreased">Text decreased</string>
+    <string name="max_size_reached">Maximum size reached</string>
+    <string name="min_size_reached">Minimum size reached</string>
+
+    <!-- Connection Alerts -->
+    <string name="no_internet_connection">No internet connection</string>
+    <string name="alerts_not_updated">Alerts may not be updated. Showing last saved information.</string>
+    <string name="offline_mode">Offline mode</string>
+
+    <!-- Historical Data -->
+    <string name="historical_highlights">Historical Highlights</string>
+    <string name="historical_highlights_desc">Discover the key moments that shaped Campeche\'s history</string>
+    <string name="tap_to_read">Tap to read</string>
+    <string name="notable_fact">Notable Fact</string>
+
+    <!-- Urban Transport -->
+    <string name="urban_transport">Urban Transport</string>
+    <string name="urban_transport_desc">Bus and van schedules in all Campeche municipalities</string>
+    <string name="buses">Buses</string>
+    <string name="vans">Vans</string>
+    <string name="transport_schedule">Schedule</string>
+    <string name="daily">Monday to Sunday</string>
+    <string name="local_fares_note">Fares vary by municipality and are set locally</string>
+</resources>

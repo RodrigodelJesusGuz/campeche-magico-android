@@ -1,0 +1,210 @@
+═══════════════════════════════════════════════════════════════════════════════
+                    INVENTARIO COMPLETO DE IMÁGENES
+                CAMPECHE MÁGICO - FASE 7A + FASES 8A/8B/9
+═══════════════════════════════════════════════════════════════════════════════
+
+FECHA: Actualizado con Fases 8A, 8B, 9 y Actualización de Eventos/Festividades
+ESTADO FASE 7B: EN PROGRESO
+TOTAL DE ELEMENTOS CON IMÁGENES: 115 elementos
+TOTAL DE URLs ÚNICAS: 166 imágenes
+
+✅ COMPLETADO (Diciembre 2025):
+- ✅ CATEGORÍA 1: Headers/Banners (3 imágenes) - HomeScreen, HistoriaScreen, MovilidadScreen
+- ✅ CATEGORÍA 2: Municipios (13 imágenes) - Modelo cambiado a imagenRes: Int
+- ✅ CATEGORÍA 3: Sitios Históricos (39 imágenes) - Modelo cambiado a imagenes: List<Int>
+
+⏳ PENDIENTE:
+- CATEGORÍA 4: Playas (21 imágenes)
+- CATEGORÍA 5: Rutas Temáticas (12 imágenes)
+- CATEGORÍA 6: Épocas Históricas (6 imágenes)
+- CATEGORÍA 7-16: Artesanías, Gastronomía, Festividades, etc. (72 imágenes restantes)
+
+IMPORTANTE:
+- Categorías 1-3: RECURSOS LOCALES (R.drawable) ✅
+- Categorías 4-16: URLs externas de Unsplash (pendiente reemplazo)
+- Nombres sugeridos en MINÚSCULAS sin números
+
+═══════════════════════════════════════════════════════════════════════════════
+                        IMÁGENES HARDCODEADAS EN PANTALLAS
+═══════════════════════════════════════════════════════════════════════════════
+Categoria 10 pendiente
+═══════════════════════════════════════════════════════════════════════════════
+                        CATEGORÍA 10: RESTAURANTES (10 ELEMENTOS)
+═══════════════════════════════════════════════════════════════════════════════
+
+Ubicación: RestauranteRepository.kt
+Campo en modelo: imagenUrl (String) - 1 IMAGEN CADA UNA
+Uso: Cards en HomeScreen y MunicipioDetailScreen
+Tamaño recomendado: 800x600px
+
+RESTAURANTE 01 - LA PIGUA
+──────────────────────────
+URL: https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800
+Nombre: restaurante_la_pigua.jpg
+Descripción: Restaurante de mariscos
+
+RESTAURANTE 02 - MARGANZO
+──────────────────────────
+URL: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800
+Nombre: restaurante_marganzo.jpg
+Descripción: Restaurante elegante
+
+RESTAURANTE 03 - CASA VIEJA DEL RÍO
+────────────────────────────────────
+URL: https://images.unsplash.com/photo-1552566626-52f8b828add9?w=800
+Nombre: restaurante_casa_vieja_rio.jpg
+Descripción: Restaurante junto al río
+
+RESTAURANTE 04 - EL BASTIÓN DE CAMPECHE
+────────────────────────────────────────
+URL: https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=800
+Nombre: restaurante_bastion_campeche.jpg
+Descripción: Restaurante histórico
+
+RESTAURANTE 05 - CENADURIA LOS PORTALES
+────────────────────────────────────────
+URL: https://images.unsplash.com/photo-1565299585323-38d6b0865b47?w=800
+Nombre: restaurante_cenaduria_portales.jpg
+Descripción: Cenaduria tradicional
+
+RESTAURANTE 06 - EL CORAL
+──────────────────────────
+URL: https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800
+Nombre: restaurante_el_coral.jpg
+Descripción: Restaurante de mar
+
+RESTAURANTE 07 - LUZ DE LUNA
+─────────────────────────────
+URL: https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800
+Nombre: restaurante_luz_luna.jpg
+Descripción: Ambiente romántico
+
+RESTAURANTE 08 - LA CHOZA DE CHAMPOTÓN
+───────────────────────────────────────
+URL: https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800
+Nombre: restaurante_choza_champoton.jpg
+Descripción: Comida regional
+
+RESTAURANTE 09 - DON LUIS
+──────────────────────────
+URL: https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800
+Nombre: restaurante_don_luis.jpg
+Descripción: Restaurante familiar
+
+RESTAURANTE 10 - MARISCOS EL CAPITÁN
+─────────────────────────────────────
+URL: https://images.unsplash.com/photo-1559339352-11d035aa65de?w=800
+Nombre: restaurante_mariscos_capitan.jpg
+Descripción: Especialidad en mariscos
+
+═══════════════════════════════════════════════════════════════════════════════
+                            RESUMEN ESTADÍSTICO
+═══════════════════════════════════════════════════════════════════════════════
+
+TOTAL DE ELEMENTOS CON IMÁGENES: 112
+
+DISTRIBUCIÓN POR CATEGORÍA:
+───────────────────────────
+CATEGORÍAS ORIGINALES (FASE 7A):
+1. Headers/Banners (hardcoded):        3 imágenes
+2. Municipios:                        13 imágenes (1 por municipio)
+3. Sitios Históricos:                 37 imágenes (2-3 por sitio, 15 sitios)
+4. Playas:                            21 imágenes (1-3 por playa, 10 playas)
+5. Rutas Temáticas:                   12 imágenes (2 por ruta, 6 rutas)
+6. Épocas Históricas:                  6 imágenes (1 por época)
+7. Artesanías:                         8 imágenes (1 por artesanía)
+8. Gastronomía:                        8 imágenes (1 por platillo)
+9. Festividades:                      10 imágenes (1-2 por festividad, 6 festiv.)
+10. Restaurantes:                     10 imágenes (1 por restaurante)
+11. Eventos:                           6 imágenes (1 por evento)
+12. Tren Maya:                         7 imágenes (1 por estación)
+
+CATEGORÍAS NUEVAS (FASES 8A/8B/9):
+13. Onboarding:                        2 imágenes (bienvenida + celebración)
+14. Hoteles:                          10 imágenes (1 por hotel, 4 municipios)
+15. Cafeterías:                       10 imágenes (1 por cafetería)
+16. Navigation Drawer:                 1 imagen (header background)
+
+TOTAL DE IMÁGENES:                   164 imágenes
+  - Fase 7A (original):              141 imágenes
+  - Fases 8A/8B/9 (nuevas):           23 imágenes
+
+URLS MÁS REPETIDAS (necesitan imágenes diferentes):
+──────────────────────────────────────────────────
+- photo-1518105779142-d975f22f1b0a (Centro histórico) - usada ~10 veces
+- photo-1566073771259-6a8506099945 (Colonial) - usada ~8 veces
+- photo-1559827260-dc66d52bef19 (Playa/mar) - usada ~15 veces
+- photo-1505142468610-359e7d316be0 (Costa) - usada ~12 veces
+- photo-1518638150340-f706e86654de (Arqueológico) - usada ~10 veces
+
+═══════════════════════════════════════════════════════════════════════════════
+                        NOTAS PARA FASE 7B
+═══════════════════════════════════════════════════════════════════════════════
+
+1. FORMATO DE NOMBRES:
+   - Usar MINÚSCULAS solamente
+   - Sin números en nombres (usar texto: _01, _02)
+   - Guiones bajos para separar palabras
+   - Extensión .jpg preferida
+   - Ejemplo: municipio_campeche.jpg
+
+2. UBICACIÓN DE ARCHIVOS:
+   - Todas las imágenes deben ir a: app/src/main/res/drawable/
+   - Android redimensiona automáticamente para diferentes densidades
+   - Se puede usar drawable-xxxhdpi para imágenes de alta calidad
+
+3. OPTIMIZACIÓN:
+   - Comprimir JPG a 80-85% calidad
+   - Tamaño máximo por imagen: 500KB
+   - Para banners: 1200x400px
+   - Para cards: 800x600px
+   - Para galerías: 1200x800px
+   - Para artesanías: 800x800px (cuadradas)
+
+4. REEMPLAZO EN CÓDIGO:
+   - Cambiar todas las URLs de Unsplash por: R.drawable.nombre_imagen
+   - Reemplazar rememberAsyncImagePainter() por painterResource()
+   - Actualizar todos los repositorios
+   - Eliminar dependencia de Coil (opcional, solo si no se necesita)
+
+5. PRIORIDAD DE REEMPLAZO:
+   CRÍTICA (Primera vez):
+   - Onboarding (2 imágenes) - Se ven al abrir la app por primera vez
+   - Drawer Header (1 imagen) - Visible en todas las pantallas
+
+   Alta prioridad:
+   - Municipios (13 imágenes) - pantalla principal
+   - Headers/Banners (3 imágenes) - visible inmediatamente
+   - Sitios históricos principales (15 primeras imágenes)
+
+   Media prioridad:
+   - Hoteles (10 imágenes) - Onboarding recomendaciones
+   - Cafeterías (10 imágenes) - Onboarding recomendaciones
+   - Playas, Rutas, Historia
+   - Restaurantes, Eventos
+
+   Baja prioridad:
+   - Galerías adicionales (imágenes 2 y 3 de sitios/playas)
+   - Tren Maya, Artesanías, Festividades
+
+6. ICONOS NO MODIFICABLES:
+   - Icons.Default.* (Material Icons) - NO CAMBIAR
+   - Icons de navegación bottom bar - NO CAMBIAR
+   - Icons de FABs (Language, Emergency) - NO CAMBIAR
+   - Icons en cards (Terrain, Schedule, Money, etc.) - NO CAMBIAR
+
+═══════════════════════════════════════════════════════════════════════════════
+                                FIN DEL INVENTARIO
+═══════════════════════════════════════════════════════════════════════════════
+
+Archivo generado para FASE 7A
+ACTUALIZADO con Fases 8A, 8B y 9 (Onboarding + Drawer)
+Siguiente paso: FASE 7B - Reemplazar 164 URLs por imágenes locales
+Fecha: Inventario actualizado con nuevas fases
+
+NOTAS ADICIONALES PARA FASE 7B:
+- Total de archivos a crear en drawable/: 164 imágenes
+- 23 imágenes nuevas de Onboarding, Hoteles, Cafeterías y Drawer
+- Prioridad CRÍTICA: Las 3 imágenes del onboarding y drawer (primera impresión)
+- Repositorios nuevos a actualizar: HotelRepository.kt, CafeteriaRepository.kt
+- Pantallas nuevas a actualizar: WelcomeScreen.kt, FinalOnboardingScreen.kt, DrawerContent.kt

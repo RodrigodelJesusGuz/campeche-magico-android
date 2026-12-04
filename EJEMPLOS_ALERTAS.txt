@@ -1,0 +1,105 @@
+═══════════════════════════════════════════════════════════════
+        EJEMPLOS DE ESTRUCTURA PARA ALERTAS Y AVISOS
+═══════════════════════════════════════════════════════════════
+
+Campos necesarios:
+- id: [número único]
+- tipo: [clima, evento, vialidad, turismo, emergencia]
+- fecha: [YYYY-MM-DD]
+- titulo: [español]
+- tituloEn: [inglés]
+- mensaje: [español]
+- mensajeEn: [inglés]
+- urgente: [true/false]
+- icono: [nombre del icono]
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 1 - CLIMA (Lluvias)
+───────────────────────────────────────────────────────────────
+tipo: clima
+fecha: 2025-12-08
+titulo: Alerta por Lluvias Intensas
+tituloEn: Heavy Rain Alert
+mensaje: Se esperan lluvias fuertes en la región de Campeche durante las próximas 48 horas. Se recomienda precaución al conducir y evitar zonas propensas a inundaciones.
+mensajeEn: Heavy rainfall is expected in the Campeche region over the next 48 hours. Use caution when driving and avoid flood-prone areas.
+urgente: true
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 2 - EVENTO ACADÉMICO (UTCAM)
+───────────────────────────────────────────────────────────────
+tipo: evento
+fecha: 2025-12-15
+titulo: Presentación de Proyectos UTCAM 2025
+tituloEn: UTCAM 2025 Project Presentation
+mensaje: La Universidad Tecnológica de Campeche presenta sus proyectos de fin de año el 9 de diciembre. Entrada libre. Horario: 9:00 AM - 3:00 PM en el campus central.
+mensajeEn: The Technological University of Campeche presents its year-end projects on December 9th. Free admission. Hours: 9:00 AM - 3:00 PM at the main campus.
+urgente: false
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 3 - EVENTO CULTURAL
+───────────────────────────────────────────────────────────────
+tipo: turismo
+fecha: 2025-12-20
+titulo: Festival de Luz y Sonido en el Centro Histórico
+tituloEn: Light and Sound Festival in Historic Center
+mensaje: Del 20 al 24 de diciembre disfruta del espectacular festival de luz y sonido en las murallas de Campeche. Presentaciones cada noche a las 8:00 PM.
+mensajeEn: From December 20-24, enjoy the spectacular light and sound festival at Campeche's walls. Presentations every night at 8:00 PM.
+urgente: false
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 4 - VIALIDAD
+───────────────────────────────────────────────────────────────
+tipo: vialidad
+fecha: 2025-12-10
+titulo: Cierre Temporal Av. Ruiz Cortines
+tituloEn: Temporary Closure of Ruiz Cortines Ave.
+mensaje: Por trabajos de mantenimiento, la Av. Ruiz Cortines estará cerrada del 10 al 12 de diciembre. Se recomienda tomar rutas alternas.
+mensajeEn: Due to maintenance work, Ruiz Cortines Ave. will be closed from December 10-12. Alternative routes are recommended.
+urgente: true
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 5 - TURISMO (Horarios especiales)
+───────────────────────────────────────────────────────────────
+tipo: turismo
+fecha: 2025-12-25
+titulo: Horarios Especiales Navideños en Museos
+tituloEn: Special Christmas Hours at Museums
+mensaje: Los museos y sitios arqueológicos tendrán horarios especiales del 24 al 26 de diciembre. Consulta horarios en cada sitio.
+mensajeEn: Museums and archaeological sites will have special hours from December 24-26. Check hours at each location.
+urgente: false
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 6 - EMERGENCIA
+───────────────────────────────────────────────────────────────
+tipo: emergencia
+fecha: 2025-12-08
+titulo: Suspensión Temporal de Servicio de Agua
+tituloEn: Temporary Water Service Suspension
+mensaje: El servicio de agua será suspendido temporalmente en la Col. Bellavista de 10:00 AM a 2:00 PM por trabajos de emergencia.
+mensajeEn: Water service will be temporarily suspended in Col. Bellavista from 10:00 AM to 2:00 PM due to emergency work.
+urgente: true
+
+
+═══════════════════════════════════════════════════════════════
+
+EJEMPLO 7 - EVENTO DEPORTIVO
+───────────────────────────────────────────────────────────────
+tipo: evento
+fecha: 2025-12-18
+titulo: Maratón Campeche Corre 2025
+tituloEn: Campeche Runs Marathon 2025
+mensaje: El 18 de diciembre se llevará a cabo el maratón anual. Habrá cierres viales en el malecón de 6:00 AM a 12:00 PM.
+mensajeEn: The annual marathon will take place on December 18th. Road closures on the waterfront from 6:00 AM to 12:00 PM.
+urgente: false
+
